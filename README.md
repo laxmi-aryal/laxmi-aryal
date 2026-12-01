@@ -2,7 +2,7 @@
 
 3rd-year **Informatics Engineering** undergraduate at **ESTiG – Universidade Politécnica de Bragança (UPB)**, Portugal.
 
-I enjoy building practical, well-architected software and exploring how **Applied AI, Large Language Models (LLMs), and Generative AI** can be integrated into real engineering systems—not just as thin wrappers, but combined with solid backend, mobile, data, and security foundations.
+I  enjoy building practical software across mobile, backend, and data-driven systems, with strong interests in application security, networking, and applied AI (including LLMs and Gen AI).
 
 #### Focus & Interests
 - **Applied AI & Generative AI:** LLMs, AI agents, retrieval/structured-data pipelines, and predictive modelling
